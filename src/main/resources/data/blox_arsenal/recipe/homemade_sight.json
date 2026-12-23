@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" G ", "P R", "P  "],
+  "key": {
+    "G": "minecraft:glass",
+    "P": "minecraft:oak_planks",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "blox_arsenal:homemade_sight",
+    "count": 1
+  }
+}
